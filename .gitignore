@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local inputs and generated results.
+data/
+output/
+*.pdb
+*.rmf3
+*.pkl
+*.zip
+*.mrc
+*.png
+*.svf
+*.svg
+*.pdf
+*.json
+*.csv
+
+# Figure data and results that use paths outside data/ and output/.
+/figure3/BBM_single_well/
+/figure3/BBM_single_well_curvedpaths/
+/figure4/*.xl.db
